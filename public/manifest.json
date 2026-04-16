@@ -1,0 +1,22 @@
+{
+  "name": "AgriVision AI",
+  "short_name": "AgriVision",
+  "description": "AI-powered crop disease detection and agricultural advisory platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#22c55e",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["agriculture", "education", "utilities"],
+  "lang": "en",
+  "dir": "ltr"
+}
